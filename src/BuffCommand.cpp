@@ -3,6 +3,7 @@
 #include "World.h"
 #include "WorldSession.h"
 #include "Config.h"
+#include "DatabaseEnv.h"
 #include "GameTime.h"
 #include "Chat.h"
 
